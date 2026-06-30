@@ -1,0 +1,41 @@
+body{
+    font-family:Arial,sans-serif;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+.produtos{
+    padding:20px;
+}
+
+.grade-produtos{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.produto{
+    border:1px solid #ccc;
+    padding:15px;
+    width:300px;
+}
+
+.produto img{
+    width:100%;
+}
+
+button{
+    cursor:pointer;
+    padding:10px;
+}
+
+.carrinho{
+    padding:20px;
+}
